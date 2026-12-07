@@ -5,7 +5,7 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 
 # ijapesigan/sem
 
-Updated 2026-12-06 23:39:51 UTC.
+Updated 2026-12-07 03:27:55 UTC.
 
 <!-- badges: start -->
 [![Make Project](https://github.com/ijapesigan/docker-sem/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-sem/actions/workflows/make.yml)
@@ -45,13 +45,8 @@ apptainer shell sem.sif
 
 R packages from CRAN (`scripts/cran.txt`), with their dependencies:
 
-- then replaces it with 2.23.1, and later installs skip it
-  (–skipinstalled): lavaan, ifaTools, metaSEM, symSEM, semlbci, semmcci,
+- or later: lavaan, OpenMx, ifaTools, metaSEM, symSEM, semlbci, semmcci,
   MplusAutomation, semPlot
-- and Imports; the packages its vignettes load: roxygen2, pkgbuild,
-  knitr, rmarkdown, markdown, Rcpp, RcppEigen, RcppParallel,
-  StanHeaders, BH, rpf, Matrix, digest, MASS, lifecycle, dplyr, ggplot2,
-  reshape2
 
 R packages from GitHub (`scripts/github.txt`), installed after CRAN:
 

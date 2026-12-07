@@ -19,7 +19,8 @@ bash install-cran.sh
 bash rproject_sys.sh
 bash rproject.sh
 bash install-github.sh
-bash openmx.sh
+# CRAN's OpenMx before 2.23.1 has the continuous-time noise covariance bug
+Rscript -e "stopifnot(packageVersion('OpenMx') >= '2.23.3')"
 bash mpdemo.sh
 bash mplusshiny.sh
 bash check.sh
